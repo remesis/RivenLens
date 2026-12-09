@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "snapshot": {
-    "date": "2026-10-07"
+    "date": "2026-12-09"
   },
   "rangeModel": {
     "maxRank": 8,
@@ -41,7 +41,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.0099999998,
+        "value": 0.0149999997,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -118,7 +118,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0099999998,
+        "value": 0.0149999997,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -140,7 +140,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0099999998,
+        "value": 0.0149999997,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -296,7 +296,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01333,
+        "value": 0.019995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -373,7 +373,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -395,7 +395,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -573,7 +573,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -584,7 +584,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -595,7 +595,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -828,7 +828,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01333,
+        "value": 0.019995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -905,7 +905,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -927,7 +927,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1094,7 +1094,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01333,
+        "value": 0.019995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1171,7 +1171,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1193,7 +1193,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1360,7 +1360,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01333,
+        "value": 0.019995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1437,7 +1437,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1459,7 +1459,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.013333,
+        "value": 0.0199995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1637,7 +1637,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1648,7 +1648,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1659,7 +1659,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0133,
+        "value": 0.01995,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1949,7 +1949,8 @@
     "044114144041044401944440",
     "844114184841444441444444",
     "044114104041944401944449",
-    "044114104041044401044440"
+    "044114104041044401044440",
+    "844114174841444441444444"
   ],
   "families": [
     [
@@ -4046,6 +4047,21 @@
       "Aksondol",
       "Pistol",
       6
+    ],
+    [
+      "Dabormu",
+      "Melee",
+      19
+    ],
+    [
+      "Rain & Shine",
+      "Melee",
+      19
+    ],
+    [
+      "Vondar",
+      "Shotgun",
+      60
     ]
   ],
   "weapons": [
@@ -4577,6 +4593,17 @@
       [
         [
           "Cyath",
+          "Base",
+          1.2
+        ]
+      ]
+    ],
+    [
+      419,
+      "Melee",
+      [
+        [
+          "Dabormu",
           "Base",
           1.2
         ]
@@ -5871,6 +5898,17 @@
       ]
     ],
     [
+      420,
+      "Melee",
+      [
+        [
+          "Rain & Shine",
+          "Base",
+          1.2
+        ]
+      ]
+    ],
+    [
       295,
       "Melee",
       [
@@ -6421,6 +6459,11 @@
         [
           "Vitrica",
           "Base",
+          1.2
+        ],
+        [
+          "Vitrica Prime",
+          "Prime",
           1.2
         ]
       ]
@@ -7692,6 +7735,11 @@
           "Rauta",
           "Base",
           1.2
+        ],
+        [
+          "Rauta Prime",
+          "Prime",
+          1.2
         ]
       ]
     ],
@@ -8168,6 +8216,17 @@
         [
           "Vinquibus (Rifle)",
           "Rifle",
+          1.2
+        ]
+      ]
+    ],
+    [
+      421,
+      "Primary",
+      [
+        [
+          "Vondar",
+          "Base",
           1.2
         ]
       ]

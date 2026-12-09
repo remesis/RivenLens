@@ -65,11 +65,13 @@ identified separately. These are reference data, not a guarantee of game behavio
 
 The catalog includes the weapons from [Update 44: Iceblade of Narin](https://www.warframe.com/en/patch-notes/pc/44-0-0)
 and DE's [September 2026 disposition changes](https://forums.warframe.com/topic/1523355-september-2026-riven-dispositions/).
-New weapons start at 0.50. Nunchasa uses Rifle ranges; Aksondol uses Pistol ranges.
+Nunchasa uses Rifle ranges and Aksondol uses Pistol ranges.
 Their Puncture/Cold damage profiles are cross-checked against
 [Nunchasa](https://overframe.gg/items/arsenal/8051/nunchasa/) and
 [Aksondol](https://overframe.gg/items/arsenal/8050/aksondol/) reference entries.
-Existing weapon pools, vintage flags and stat baselines are otherwise unchanged.
+Shared 1.2 Riven ranges follow [Hotfix 44.1.3](https://www.warframe.com/en/patch-notes/pc/44-1-3).
+[Update 45: Tau](https://www.warframe.com/en/patch-notes/pc/45-0-0) adds weapon
+entries and increases Impact, Puncture, and Slash Riven stat values.
 
 The Arbitrations logo is supplied by the Arbitrations project. Warframe and its
 associated names and trademarks belong to Digital Extremes. No trademark rights,
