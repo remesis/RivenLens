@@ -296,7 +296,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.019995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -373,7 +373,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -395,7 +395,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -573,7 +573,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -584,7 +584,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -595,7 +595,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -828,7 +828,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.019995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -905,7 +905,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -927,7 +927,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1094,7 +1094,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.019995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1171,7 +1171,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1193,7 +1193,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1360,7 +1360,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.019995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1437,7 +1437,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1459,7 +1459,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.0199995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1637,7 +1637,7 @@
       {
         "id": "puncture",
         "name": "Puncture",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1648,7 +1648,7 @@
       {
         "id": "impact",
         "name": "Impact",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
@@ -1659,7 +1659,7 @@
       {
         "id": "slash",
         "name": "Slash",
-        "value": 0.01995,
+        "value": 0.02,
         "unit": "%",
         "reverse": false,
         "roundTo": 0.1,
